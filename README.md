@@ -2,7 +2,7 @@
 
 Acestea sunt laboratoarele pentru cursul de **Inteligență Artificială**, anul 3, specializarea **ELA** de la **ETTI**.
 
-**Student:** Nicorici Ioan
+**Student:** Chiritoiu Constantin-Sorin
 
 ## Lista laboratoarelor
 
